@@ -1,0 +1,4 @@
+baseURL = 'https://k0LecA.github.io/deb'
+locale = 'en-us'
+title = 'Pakeistas title'
+theme = "paper"

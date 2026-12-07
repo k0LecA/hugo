@@ -1,0 +1,4 @@
+[submodule "myblog/public"]
+	path = myblog/public
+	url = git@github.com:k0LecA/deb.git
+	branch = main
